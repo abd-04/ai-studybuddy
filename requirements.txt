@@ -1,0 +1,16 @@
+streamlit
+langchain==0.2.14
+langchain-community==0.2.12
+langgraph==0.2.20
+langchain-core==0.2.43
+langsmith==0.1.147
+sentence-transformers==2.2.2
+transformers==4.41.2
+huggingface_hub==0.23.5
+faiss-cpu
+python-dotenv
+groq
+arxiv
+wikipedia
+pypdf
+mcp
