@@ -14,3 +14,4 @@ arxiv
 wikipedia
 pypdf
 mcp
+langchain-groq==0.1.9
